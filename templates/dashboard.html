@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Analyse INF 232</title>
+    <style>
+        body { font-family: sans-serif; text-align: center; background: #f8f9fa; padding: 20px; }
+        .card { background: white; padding: 20px; border-radius: 10px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); display: inline-block; width: 80%; }
+        .result { margin: 20px; padding: 15px; border-left: 5px solid #007bff; background: #e9ecef; text-align: left; }
+        img { width: 100%; max-width: 600px; }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h1>Résultats de l'Analyse (EC2)</h1>
+        
+        <img src="{{ graph_url }}" alt="Graphique">
+
+        <div class="result">
+            <h3>📈 Régression Linéaire :</h3>
+            <p>Pour 10h d'écran, le sommeil prédit est de : <strong>{{ prediction }} heures</strong>.</p>
+        </div>
+
+        <div class="result">
+            <h3>🎯 Classification Supervisée :</h3>
+            <p>État prédit pour un profil (20 ans, 10h écran) : <strong>{{ etat_predit }}</strong></p>
+        </div>
+
+        <br>
+        <a href="/">Retour au formulaire</a>
+    </div>
+</body>
+</html>
